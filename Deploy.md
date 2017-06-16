@@ -157,10 +157,10 @@ dotnet restore -r ubuntu.16.10-x64
 cd src/Telegram.Bot.Sample
 # rm -rf bin/publish/*
 dotnet publish -c Release -o bin/publish -r ubuntu.16.10-x64
-sudo chmod ug+x bin/publish/Telegram.Bot.Sample
 
 # sudo rm -rf /var/www/aspnet/samplebot/*
 sudo cp -r bin/publish/* /var/www/aspnet/samplebot/
+sudo chmod ug+x /var/www/aspnet/samplebot/Telegram.Bot.Sample
 ```
 
 In addition to _appsettings.json_ file, you can store the production secrets in a file like the one below:
