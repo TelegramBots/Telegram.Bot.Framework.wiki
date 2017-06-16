@@ -157,6 +157,7 @@ dotnet restore -r ubuntu.16.10-x64
 cd src/Telegram.Bot.Sample
 # rm -rf bin/publish/*
 dotnet publish -c Release -o bin/publish -r ubuntu.16.10-x64
+sudo chmod ug+x bin/publish/Telegram.Bot.Sample
 
 # sudo rm -rf /var/www/aspnet/samplebot/*
 sudo cp -r bin/publish/* /var/www/aspnet/samplebot/
