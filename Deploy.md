@@ -152,8 +152,7 @@ mkdir source-code && cd source-code
 git clone https://github.com/pouladpld/Telegram.Bot.Framework.git .
 
 # Build the project
-dotnet restore -r ubuntu.16.10-x64 &&
-dotnet build -r ubuntu.16.10-x64
+dotnet restore -r ubuntu.16.10-x64
 
 cd src/Telegram.Bot.Sample
 # rm -rf bin/publish/*
