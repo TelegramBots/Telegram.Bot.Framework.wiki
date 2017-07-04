@@ -141,7 +141,7 @@ server {
 ```
 
 ```bash
-sudo nginx -t
+sudo nginx -t &&
 sudo systemctl restart nginx
 ```
 
